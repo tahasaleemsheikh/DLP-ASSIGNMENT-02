@@ -1,6 +1,6 @@
 # Robust CIFAR-10 Classification with 500 Training Images
 
-**Deep Learning for Perception, Assignment 2, Section B**  
+**Deep Learning for Perception, Assignment 2, Section E**  
 Taha Saleem · Roll No. 23F-0517 · FAST-NUCES · Fall 2026
 
 A small Inception-style CNN (**567,018 parameters**) trained **from scratch** on only 500 CIFAR-10 images (400 train / 100 validation). The goal is to generalise to a **shifted** test set with rotation, brightness/contrast changes, blur, noise, occlusion and one hidden corruption.
